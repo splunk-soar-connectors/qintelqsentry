@@ -1,12 +1,26 @@
 # Qintel QSentry
 
-Publisher: Qintel, LLC \
-Connector Version: 1.0.1 \
-Product Vendor: Qintel \
-Product Name: Qintel QSentry \
+Publisher: Qintel, LLC <br>
+Connector Version: 1.0.1 <br>
+Product Vendor: Qintel <br>
+Product Name: Qintel QSentry <br>
 Minimum Product Version: 5.0.0
 
 This app retrieves IP reputation and anonymization data from Qintel's QSentry platform
+
+The supported product version pattern is `.*`.
+
+QSentry helps identify IP addresses associated with proxies, VPNs, or known
+fraud. It combines Qintel's deep and dark web research with data from commercial
+anonymization services.
+
+The default API endpoint is `https://api.qsentry.qintel.com` on TCP port 443.
+When no proxy is configured, requests can fail with `no host given` before
+connecting. This can affect the default endpoint and custom URLs set in `remote`.
+
+See [Qintel's integration documentation](https://docs.qintel.com/integrations/overview)
+for more information. Contact Qintel sales at contactus@qintel.com or support at
+integrations-support@qintel.com.
 
 ### Configuration variables
 
@@ -19,14 +33,14 @@ VARIABLE | REQUIRED | TYPE | DESCRIPTION
 
 ### Supported Actions
 
-[test connectivity](#action-test-connectivity) - Validate the asset configuration for connectivity using supplied configuration \
+[test connectivity](#action-test-connectivity) - Validate the asset configuration for connectivity using supplied configuration <br>
 [ip reputation](#action-ip-reputation) - Queries for IP intelligence data
 
 ## action: 'test connectivity'
 
 Validate the asset configuration for connectivity using supplied configuration
 
-Type: **test** \
+Type: **test** <br>
 Read only: **True**
 
 #### Action Parameters
@@ -41,7 +55,7 @@ No Output
 
 Queries for IP intelligence data
 
-Type: **investigate** \
+Type: **investigate** <br>
 Read only: **True**
 
 #### Action Parameters
@@ -70,7 +84,7 @@ ______________________________________________________________________
 
 Auto-generated Splunk SOAR Connector documentation.
 
-Copyright 2025 Splunk Inc.
+Copyright 2026 Splunk Inc.
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
