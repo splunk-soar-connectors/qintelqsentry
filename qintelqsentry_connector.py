@@ -23,7 +23,7 @@ import phantom.app as phantom
 from phantom.action_result import ActionResult
 from phantom.base_connector import BaseConnector
 
-from qintelqsentry_consts import *
+import qintelqsentry_consts as consts
 from qintelqsentry_helper import search_qsentry
 
 
@@ -132,7 +132,7 @@ class QSentryConnector(BaseConnector):
         if not isinstance(self._state, dict):
             self.debug_print("Resetting the state file with the default format")
             self._state = {"app_version": self.get_app_json().get("app_version")}
-            return self.set_status(phantom.APP_ERROR, QINTELQSENTRY_STATE_FILE_CORRUPT_ERR)
+            return self.set_status(phantom.APP_ERROR, consts.QINTELQSENTRY_STATE_FILE_CORRUPT_ERR)
 
         # Custom validator for IP address
         self.set_validator("ip", self._is_ip)
@@ -155,7 +155,7 @@ class QSentryConnector(BaseConnector):
         self.client_args = {
             "remote": config.get("remote"),
             "token": config["token"],
-            "user_agent": USER_AGENT,
+            "user_agent": consts.USER_AGENT,
             "logger": self.debug_print,
             "proxies": self._proxies,
         }
