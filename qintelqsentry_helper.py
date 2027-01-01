@@ -1,4 +1,4 @@
-# File: qintelqsentry_helper.py
+# This source file is qintelqsentry_helper.py.
 #
 # Copyright (c) 2022-2025 Qintel, LLC
 #

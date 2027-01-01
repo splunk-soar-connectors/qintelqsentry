@@ -1,4 +1,4 @@
-# File: qintelqsentry_connector.py
+# This source file is qintelqsentry_connector.py.
 #
 # Copyright (c) 2022-2025 Qintel, LLC
 #
